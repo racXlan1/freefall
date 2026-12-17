@@ -6,6 +6,9 @@
   </picture>
 </h1>
 
+> **Freefall Desk for Windows** · [中文说明与构建步骤](desk/README.md) · [Source](desk/).
+> This fork maintains the desktop app on the `desk` branch. The `main` branch tracks upstream Freefall.
+
 <p align="center">
   <a href="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml"><img src="https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>

@@ -1,0 +1,12 @@
+/target/
+/ui-*.png
+/.freefall/
+/FreefallDesk/
+/model.json
+/prompts.json
+/limits.json
+/consent.json
+/*.dpapi
+/*.exe
+/*.msi
+/*.zip
